@@ -1,0 +1,87 @@
+
+{% extends "base.html" %}
+
+{% block title %}
+Login | Sumit AI
+{% endblock %}
+
+{% block body %}
+
+<div class="auth-shell">
+
+    <div class="auth-card">
+
+        <div class="brand-mark">
+            ✦
+        </div>
+
+        <p class="eyebrow">
+            YOUR PERSONAL AI
+        </p>
+
+        <h1>
+            Welcome back.
+        </h1>
+
+        <p class="muted">
+            Sign in to continue your conversations.
+        </p>
+
+
+        <form method="POST">
+
+            <label>
+                Username or email
+            </label>
+
+            <input
+                type="text"
+                name="identity"
+                required
+                placeholder="Enter username or email"
+            >
+
+
+            <label>
+                Password
+            </label>
+
+            <input
+                type="password"
+                name="password"
+                required
+                placeholder="Enter password"
+            >
+
+
+            <button class="primary full" type="submit">
+
+                Sign in
+
+                <span>→</span>
+
+            </button>
+
+        </form>
+
+
+        <p class="switch">
+
+            New to Sumit AI?
+
+            <a href="{{ url_for('register') }}">
+                Create account
+            </a>
+
+        </p>
+
+
+        <div class="tiny">
+            Private workspace · Simple · Helpful
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
