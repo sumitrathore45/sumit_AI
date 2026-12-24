@@ -41,6 +41,7 @@ def init_db():
         con.execute("""CREATE TABLE IF NOT EXISTS messages(
             id INTEGER PRIMARY KEY AUTOINCREMENT, chat_id INTEGER NOT NULL,
             role TEXT NOT NULL, content TEXT NOT NULL, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)""")
+        init_db()
 
 def login_required(fn):
     @wraps(fn)
